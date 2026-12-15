@@ -193,7 +193,7 @@ export const schema = {
       $ref: '#/definitions/__type_4',
     },
     NemesisTier: {
-      enum: [1, 2, 3, 4],
+      enum: [1, 2, 3, 4, 5],
       type: 'number',
     },
     OnLoss: {
@@ -352,7 +352,7 @@ export const schema = {
       type: 'object',
     },
     TreasureLevel: {
-      enum: [1, 2, 3],
+      enum: [1, 2, 3, 4],
       type: 'number',
     },
     TreasureRewardConfig: {
